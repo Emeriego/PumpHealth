@@ -1,0 +1,61 @@
+id,date_recorded,amount_tsh,gps_height,longitude,latitude,population,construction_year,basin,lga,public_meeting,permit,scheme_management,extraction_type,management,payment,water_quality,quantity,source,waterpoint_type,funder,installer
+1001,2013-03-08,0,37,35.9697,-6.3288,179,1997,Wami / Ruvu,Chamwino,True,False,VWC,submersible,wug,never pay,soft,enough,shallow well,other,Danida,unknown
+1002,2013-02-14,0,826,35.9883,-10.5596,797,2003,Ruvuma / Southern Coast,Namtumbo,False,True,VWC,swn 80,vwc,pay monthly,soft,enough,shallow well,communal standpipe,Government Of Tanzania,unknown
+1003,2013-03-11,0,1274,33.8727,-1.701,782,1987,Lake Victoria,Musoma Rural,True,True,VWC,gravity,vwc,pay per bucket,soft,enough,machine dbh,communal standpipe,Government Of Tanzania,DANIDA
+1004,2013-03-07,0,22,38.912,-7.9212,350,2002,Rufiji,Rufiji,True,False,VWC,gravity,vwc,never pay,salty,enough,shallow well,hand pump,unknown,DANIDA
+1005,2013-02-27,0,1486,38.3274,-4.7635,291,1982,Pangani,Lushoto,True,True,VWC,submersible,vwc,pay per bucket,soft,enough,shallow well,communal standpipe,Danida,DWE
+1006,2013-03-01,0,23,33.6732,-9.248,645,1991,Lake Nyasa,Rungwe,True,False,VWC,gravity,vwc,pay per bucket,soft,enough,shallow well,communal standpipe,Government Of Tanzania,unknown
+1007,2013-03-03,0,36,33.354,-8.9468,418,1980,Lake Rukwa,Mbeya Rural,True,True,VWC,nira/tanira,vwc,unknown,soft,enough,shallow well,other,Danida,DWE
+1008,2013-01-06,0,1,35.4321,-6.0353,105,1989,Internal,Bahi,True,True,VWC,gravity,water board,never pay,soft,enough,spring,hand pump,Danida,DANIDA
+1009,2013-01-27,500,1253,30.0767,-4.4851,603,1987,Lake Tanganyika,Kasulu,True,False,VWC,nira/tanira,wug,pay monthly,soft,insufficient,spring,hand pump,Government Of Tanzania,DANIDA
+1010,2013-01-19,0,18,33.4517,-8.992,660,1990,Lake Rukwa,Mbeya Rural,True,True,VWC,gravity,vwc,pay per bucket,soft,enough,machine dbh,communal standpipe,unknown,Government
+1011,2013-01-24,0,1164,32.9754,-2.1187,81,1993,Lake Victoria,Ukerewe,True,True,VWC,nira/tanira,vwc,pay monthly,soft,enough,shallow well,communal standpipe,unknown,DWE
+1012,2013-03-06,0,1324,34.0953,-2.9783,703,1976,Lake Victoria,Bariadi,True,True,WUG,nira/tanira,vwc,never pay,soft,enough,machine dbh,communal standpipe,Government Of Tanzania,DWE
+1013,2013-03-20,50,8,39.2019,-8.6346,489,1988,Ruvuma / Southern Coast,Kilwa,False,False,VWC,nira/tanira,wug,pay monthly,soft,insufficient,river,communal standpipe,Government Of Tanzania,DWE
+1014,2013-01-10,0,39,39.1994,-6.7822,746,2007,Wami / Ruvu,Kinondoni,True,True,WUG,gravity,water board,pay monthly,soft,enough,spring,communal standpipe,Government Of Tanzania,DWE
+1015,2013-02-14,0,1048,29.6723,-4.7857,768,1991,Lake Tanganyika,Kigoma Rural,False,False,VWC,mono,water board,never pay,soft,enough,spring,communal standpipe,World Bank,DWE
+1016,2013-03-01,50,1536,34.8496,-4.7891,613,1995,Internal,Singida Rural,True,True,VWC,gravity,vwc,never pay,soft,insufficient,spring,hand pump,Danida,DWE
+1017,2013-01-17,500,-32,31.6844,-2.6117,313,1978,Lake Victoria,Chato,True,False,VWC,gravity,vwc,unknown,soft,enough,shallow well,communal standpipe,World Bank,DANIDA
+1018,2013-03-23,500,1375,34.4639,-1.8495,346,1989,Lake Victoria,Serengeti,True,False,VWC,gravity,vwc,pay monthly,soft,dry,machine dbh,communal standpipe,Danida,unknown
+1019,2013-01-18,0,-9,33.0287,-4.2359,657,2011,Lake Tanganyika,Nzega,True,True,VWC,gravity,vwc,never pay,soft,dry,shallow well,other,Government Of Tanzania,DWE
+1020,2013-02-05,0,1493,35.6678,-3.406,76,1995,Internal,Karatu,True,False,WUG,gravity,water board,pay monthly,soft,enough,shallow well,communal standpipe,World Bank,DWE
+1021,2013-03-15,0,308,36.5426,-8.8423,223,1975,Rufiji,Ulanga,True,True,VWC,swn 80,vwc,never pay,soft,insufficient,machine dbh,communal standpipe,Government Of Tanzania,DWE
+1022,2013-01-08,500,35,32.0994,-5.0032,476,2002,Lake Tanganyika,Urambo,True,True,VWC,submersible,vwc,pay per bucket,soft,enough,spring,communal standpipe,Danida,DWE
+1023,2013-02-27,0,29,31.5267,-1.2401,849,2004,Lake Victoria,Misenyi,True,True,VWC,gravity,vwc,unknown,soft,enough,spring,hand pump,Government Of Tanzania,DWE
+1024,2013-01-24,0,275,36.661,-8.0892,686,1989,Rufiji,Kilombero,True,False,VWC,gravity,vwc,never pay,soft,enough,machine dbh,hand pump,Government Of Tanzania,DWE
+1025,2013-03-06,50,1586,34.8529,-4.769,737,1976,Internal,Singida Rural,True,True,VWC,gravity,vwc,never pay,soft,insufficient,machine dbh,hand pump,unknown,DWE
+1026,2013-01-14,0,1655,34.6286,-9.7437,187,2006,Lake Nyasa,Ludewa,True,True,VWC,submersible,vwc,never pay,soft,seasonal,spring,hand pump,Danida,DWE
+1027,2013-03-26,0,-29,33.6312,-9.3306,266,1984,Lake Nyasa,Rungwe,True,True,VWC,nira/tanira,vwc,never pay,soft,enough,machine dbh,communal standpipe,Government Of Tanzania,DWE
+1028,2013-02-23,0,1647,31.8018,-8.3686,254,2009,Lake Rukwa,Sumbawanga Rural,True,True,VWC,mono,wug,never pay,soft,insufficient,spring,communal standpipe,Government Of Tanzania,Government
+1029,2013-02-20,0,-33,32.9996,-2.8545,679,1988,Lake Victoria,Missungwi,True,False,VWC,submersible,vwc,never pay,soft,enough,shallow well,hand pump,Danida,DWE
+1030,2013-02-18,0,36,33.1466,-9.3607,491,1989,Lake Nyasa,Ileje,True,True,VWC,nira/tanira,vwc,never pay,salty,enough,shallow well,other,Government Of Tanzania,DWE
+1031,2013-02-02,0,-23,31.6053,-1.5135,205,2005,Lake Victoria,Bukoba Rural,True,False,WUA,submersible,vwc,never pay,soft,seasonal,spring,hand pump,Government Of Tanzania,DWE
+1032,2013-02-21,50,-5,34.1969,-8.757,678,1980,Rufiji,Mbarali,True,True,VWC,submersible,vwc,pay per bucket,soft,insufficient,shallow well,hand pump,Government Of Tanzania,unknown
+1033,2013-02-13,0,1295,37.0476,-3.1538,581,1976,Pangani,Siha,True,False,VWC,gravity,vwc,never pay,soft,enough,machine dbh,hand pump,Danida,DWE
+1034,2013-03-03,0,38,33.9215,-9.5181,808,2003,Lake Nyasa,Kyela,True,True,VWC,gravity,vwc,pay monthly,soft,dry,shallow well,communal standpipe,Government Of Tanzania,Government
+1035,2013-03-07,0,928,37.9039,-4.3219,511,2010,Pangani,Same,True,True,VWC,gravity,vwc,unknown,salty,enough,spring,hand pump,Danida,DWE
+1036,2013-03-15,20,1,32.4874,-3.8755,130,2012,Lake Tanganyika,Kahama,True,False,WUA,nira/tanira,water board,never pay,soft,enough,machine dbh,communal standpipe,Government Of Tanzania,DANIDA
+1037,2013-03-20,0,1061,34.8991,-10.9583,801,1979,Lake Nyasa,Mbinga,True,True,WUG,gravity,vwc,pay per bucket,soft,enough,spring,communal standpipe,Danida,DWE
+1038,2013-02-14,0,1211,37.4928,-3.3051,182,1980,Pangani,Moshi Rural,True,False,VWC,gravity,wug,pay per bucket,soft,seasonal,river,hand pump,Government Of Tanzania,DWE
+1039,2013-02-17,0,472,37.076,-6.891,68,1987,Wami / Ruvu,Kilosa,True,True,VWC,nira/tanira,vwc,never pay,soft,enough,spring,hand pump,unknown,DANIDA
+1040,2013-03-24,0,1353,30.7221,-3.6046,723,2002,Lake Tanganyika,Kibondo,False,True,WUG,gravity,wug,never pay,salty,dry,spring,hand pump,unknown,Government
+1041,2013-02-19,500,1422,34.5238,-1.8984,416,2009,Lake Victoria,Serengeti,False,True,VWC,gravity,vwc,unknown,soft,insufficient,spring,communal standpipe,Government Of Tanzania,DWE
+1042,2013-01-10,0,975,37.8499,-4.4886,587,2006,Pangani,Same,True,False,VWC,gravity,vwc,pay per bucket,soft,enough,river,communal standpipe,Government Of Tanzania,DWE
+1043,2013-03-18,0,6,33.2985,-2.5885,134,1989,Lake Victoria,Magu,False,True,VWC,gravity,vwc,pay monthly,soft,insufficient,spring,communal standpipe,World Bank,unknown
+1044,2013-01-17,0,1325,37.1213,-3.1243,654,2009,Pangani,Siha,True,True,WUG,mono,vwc,never pay,soft,enough,machine dbh,hand pump,Government Of Tanzania,DWE
+1045,2013-03-03,50,1628,34.451,-1.3546,376,1984,Lake Victoria,Tarime,True,True,VWC,gravity,vwc,pay per bucket,soft,insufficient,river,other,World Bank,DWE
+1046,2013-02-02,0,30,39.2481,-7.2166,897,1979,Wami / Ruvu,Mkuranga,True,True,VWC,gravity,vwc,unknown,soft,insufficient,river,communal standpipe,Government Of Tanzania,unknown
+1047,2013-01-18,0,1636,35.4931,-4.507,579,1991,Internal,Hanang,False,True,VWC,gravity,vwc,unknown,soft,insufficient,spring,hand pump,World Bank,DWE
+1048,2013-01-11,0,1578,34.9016,-4.7295,846,1978,Internal,Singida Rural,True,True,VWC,nira/tanira,vwc,never pay,soft,seasonal,shallow well,communal standpipe,Government Of Tanzania,DWE
+1049,2013-02-17,0,1717,34.7551,-9.1421,717,2000,Rufiji,Njombe,True,True,WUG,gravity,vwc,pay per bucket,salty,enough,machine dbh,communal standpipe,Danida,DWE
+1050,2013-01-09,0,1574,31.0752,-7.5836,761,2012,Lake Rukwa,Nkasi,True,True,WUG,nira/tanira,water board,never pay,soft,dry,machine dbh,hand pump,unknown,DWE
+1051,2013-01-07,20,1793,35.4377,-4.0177,97,1979,Internal,Mbulu,True,False,VWC,gravity,vwc,pay monthly,soft,enough,shallow well,communal standpipe,Government Of Tanzania,DWE
+1052,2013-02-05,500,959,36.9247,-3.7081,703,1979,Pangani,Simanjiro,True,True,VWC,gravity,vwc,never pay,soft,insufficient,shallow well,communal standpipe,World Bank,DWE
+1053,2013-03-11,0,235,39.6111,-10.7717,550,1981,Ruvuma / Southern Coast,Tandahimba,True,True,VWC,swn 80,vwc,never pay,soft,dry,spring,communal standpipe,Danida,DWE
+1054,2013-02-23,500,-35,33.7167,-9.2334,367,1981,Lake Nyasa,Rungwe,True,False,VWC,gravity,wug,pay monthly,soft,seasonal,spring,hand pump,Government Of Tanzania,DWE
+1055,2013-03-11,0,1326,36.6617,-5.4762,294,1995,Wami / Ruvu,Kiteto,True,False,VWC,nira/tanira,vwc,pay per bucket,soft,enough,shallow well,hand pump,Government Of Tanzania,DANIDA
+1056,2013-03-11,20,1485,36.784,-3.3921,584,1996,Pangani,Arusha Rural,True,True,VWC,gravity,vwc,pay per bucket,soft,enough,spring,hand pump,Government Of Tanzania,DANIDA
+1057,2013-03-16,50,-27,35.9212,-4.7604,194,2011,Internal,Kondoa,True,False,VWC,gravity,vwc,unknown,soft,seasonal,spring,hand pump,Government Of Tanzania,DWE
+1058,2013-02-27,0,-21,39.6807,-7.9432,182,1991,Rufiji,Mafia,True,True,VWC,swn 80,vwc,never pay,soft,seasonal,shallow well,communal standpipe,Danida,DWE
+1059,2013-02-11,0,3,33.6076,-9.2063,789,2010,Lake Nyasa,Rungwe,True,True,VWC,gravity,wug,never pay,soft,enough,spring,communal standpipe,Government Of Tanzania,DWE
+1060,2013-02-16,50,170,38.5228,-6.5746,688,2003,Wami / Ruvu,Bagamoyo,True,False,VWC,mono,vwc,never pay,soft,seasonal,spring,other,Danida,Government

@@ -1,39 +1,22 @@
-# Python virtual environment
+# Python
 .venv/
-env/
 venv/
-
-# Byte-compiled / cache files
+env/
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Jupyter Notebook checkpoints
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
 .ipynb_checkpoints/
 
-# VS Code settings
+# Survey data: download it yourself, see data/README.md
+data/*
+!data/README.md
+
+# Editors and system
 .vscode/
-
-# macOS system files
+.idea/
 .DS_Store
-.AppleDouble
-.LSOverride
-
-# Logs and temporary files
 *.log
-*.tmp
-*.csv
-
-# Python package distribution
-*.egg-info/
-dist/
-build/
-*.egg
-
-# Pipenv / Poetry files (if any)
-Pipfile.lock
-poetry.lock
-
-# Optional: Ignore CSV / raw data (see below)
-data/
-data/raw/

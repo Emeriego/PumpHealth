@@ -1,150 +1,88 @@
-# WATER PUMP FUNCTIONALITY PREDICTION
+# PumpHealth
 
-This project predicts the functionality status of water pumps across Tanzania using machine learning. Based on features such as location, pump type, installer, water quality, and population served, the models classify pumps as functional, functional needs repair, or non-functional.
+**Which water pumps in Tanzania need attention?** PumpHealth predicts whether a pump works, needs repair or has failed, and puts pumps in the order a repair team should visit them.
 
- The project includes:
+[![CI](https://github.com/Emeriego/PumpHealth/actions/workflows/ci.yml/badge.svg)](https://github.com/Emeriego/PumpHealth/actions/workflows/ci.yml)
 
-Data cleaning and exploratory analysis to understand pump failure patterns
+![PumpHealth dashboard with a map of pump failures by district](reports/figures/overview.jpg)
 
-Feature engineering and model training for multi-class classification
+## Results
 
-Geospatial visualizations to highlight areas with high failure risk
+Measured on 11,873 pumps that were set aside before training.
 
-A dashboard for interactive insights and maintenance planning
+| If a team visits the riskiest 20% of pumps | Visits that find a problem |
+| --- | --- |
+| Chosen by PumpHealth | **93%** |
+| Chosen at random | 39% |
 
-The goal is to support decision-making for water infrastructure management and improve access to clean water in Tanzanian communities.
+Dry pumps are left out of this table. About 97% of them have failed, so finding them takes no model.
 
-## List of Columns and their description
+- **Overall:** 80.8% accuracy and a macro-F1 of 0.675 over the three conditions. Always answering "functional" gets 54%.
+- **In new areas:** accuracy drops to 75.8% and macro-F1 to 0.610 in wards the model has never seen. This is the fairer guess for real use.
+- **Main weakness:** it finds only 26% of the pumps that work but need repair. They are 7% of the data and look much like working pumps.
 
-id – Unique identifier for each waterpoint.
+| Model (5-fold cross-validation) | Macro-F1, known areas | Macro-F1, new areas |
+| --- | --- | --- |
+| **XGBoost (used)** | **0.676** | **0.610** |
+| Random forest | 0.671 | 0.595 |
+| Logistic regression | 0.576 | 0.563 |
+| Always "functional" | 0.235 | 0.235 |
 
-amount_tsh – Total static head (volume of water pumped).
+All numbers come from [`reports/metrics.json`](reports/metrics.json), which the training command writes.
 
-date_recorded – Date when the waterpoint data was recorded.
+## What the data shows
 
-funder – Organization or individual who funded the pump.
+- **Water:** 97% of dry pumps have failed, against 28% of pumps with enough water.
+- **Age:** 24% of pumps up to 5 years old have failed, and 61% of those over 30.
+- **Payment:** where nobody pays for water 48% of pumps have failed. Where people pay yearly it is 19%.
 
-gps_height – Elevation of the pump in meters. that is the altitude.
+These are patterns in the survey, not proof of a cause.
 
-installer – Organization or individual who installed the pump.
+## Try it
 
-longitude – GPS longitude of the pump location.
+You need Python 3.12 or newer. The trained model is included.
 
-latitude – GPS latitude of the pump location.
+```bash
+git clone https://github.com/Emeriego/PumpHealth.git
+cd PumpHealth
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+streamlit run app/app.py
+```
 
-wpt_name – Name of the waterpoint.
+The dashboard has four screens: a map of failures, a check for one pump, an inspection plan from a CSV file, and the model's strengths and weaknesses.
 
-num_private – Number of private water connections. people using it. NB: low number might indicate communal usage like seen in some regions in africa.
+To train the model again, [download the data](data/README.md) and run:
 
-basin – River basin where the pump is located.
+```bash
+python -m pumphealth.train            # train, test and save
+python -m pumphealth.train --compare  # also compare all models, takes several minutes
+```
 
-subvillage – Subvillage of the pump location.
+## How it works
 
-region – Administrative region name.
+```
+survey rows → clean and build features → encode → XGBoost → probability of each condition
+```
 
-region_code – Numeric code representing the region.
+- **One pipeline.** Training and the dashboard use the same saved object, so they cannot prepare the data differently.
+- **Zeros are not values.** The survey writes 0 for unknown years, heights and coordinates. These are treated as missing.
+- **No leaking answers.** Districts, funders and installers are replaced by their pumps' outcome rates. The encoder is cross-fitted inside each fold, so a pump's own outcome never reaches its features.
+- **Tested on new places.** One comparison hides whole wards, because pumps in one ward are alike and a random split makes a model look better than it is.
 
-district_code – Numeric code for the district.
+| Folder | Content |
+| --- | --- |
+| [`src/pumphealth`](src/pumphealth) | Data loading, features, models, training and prediction |
+| [`app`](app) | Streamlit dashboard |
+| [`tests`](tests) | Tests for the features, the model and every screen |
+| [`notebooks`](notebooks) | The team's original exploration |
 
-lga – Local government area of the pump.
+## Limits
 
-ward – Administrative ward of the pump.
+- The survey ran mostly from 2011 to 2013. Pumps today may be different.
+- The model estimates a pump's condition at the time of a survey. It does not forecast when a pump will fail.
+- A low risk is no guarantee. Use the list to choose where to go first, not to skip a pump for good.
 
-population – Number of people served by the pump.
+## Team and data
 
-public_meeting – Indicates if a public meeting was held for the pump.
-
-recorded_by – Name of the organization/person who recorded the data.
-
-scheme_management – Organization managing the water scheme.
-
-scheme_name – Name of the water scheme.
-
-permit – Whether the pump has a legal permit.
-
-construction_year – Year the pump was constructed.
-
-extraction_type – Method used to extract water.
-
-extraction_type_group – Grouped version of extraction type.
-
-extraction_type_class – Higher-level classification of extraction type.
-
-management – Organization responsible for maintaining the pump.
-
-management_group – Grouped management type.
-
-payment – Payment method for water usage.
-
-payment_type – Grouped payment information.
-
-water_quality – Quality of water (soft, salty, etc.).
-
-quality_group – Grouped water quality categories.
-
-quantity – Amount of water available (enough, seasonal, etc.).
-
-quantity_group – Grouped quantity categories.
-
-source – Water source type (spring, dam, borehole, etc.).
-
-source_type – More specific type of water source.
-
-source_class – Source classification (groundwater, surface, etc.).
-
-waterpoint_type – Physical type of waterpoint (e.g., communal standpipe).
-
-waterpoint_type_group – Grouped waterpoint type.
-
-status_group – Target variable: pump functionality (functional, functional needs repair, non functional).
-
-
-## HYPOTHESIS.
-
-We propose that:
-
-### Pump type influences functionality
-
-Hypothesis: Some pump types fail more often than others (e.g., handpumps vs communal standpipes).
-
-### Installer affects reliability
-
-Hypothesis: Pumps installed by certain companies/NGOs are more likely to remain functional.
-
-### Geography impacts pump functionality
-
-Hypothesis: Pumps in specific regions, districts, or basins may fail more frequently due to environmental or maintenance challenges.
-
-### Pump age correlates with failure
-
-Hypothesis: Older pumps are more likely to need repairs or be non-functional.
-
-### Population served / usage affects failure
-
-Hypothesis: Pumps serving larger populations (population) might break down more due to higher usage.
-
-### Water quality impacts pump functionality
-
-Hypothesis: hard water is more likely to damage pump faster than soft water.
-
-### Management, that is the organization responsible for maintaining the pump can influence functionality.
-
-Hypothesis: Some organisations are better managers than others.
-
-
-## RESEARCH QUESTIONS
-
-
-Do older pumps fail more often than newer ones?
-
-Are pumps serving larger populations more likely to be non-functional?
-
-Are certain regions or basins more prone to pump failures?
-
-How does the installer relate to long-term functionality?
-
-Which pump types have the highest proportion of functional pumps?
-
-Does water quality or quantity influence pump status? 
-
-How does the pump manager relate to long-term functionality?
+Built by **Godwin Ojukwu** and **Gamaliel Toka** at ReDI School. The data comes from Taarifa and the Tanzanian Ministry of Water, through DrivenData's [Pump it Up](https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table/) competition.

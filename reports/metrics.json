@@ -1,0 +1,154 @@
+{
+  "model": "XGBoost",
+  "trained_on": "2026-12-29",
+  "scikit_learn": "1.8.0",
+  "training_pumps": 47491,
+  "test": {
+    "pumps": 11873,
+    "accuracy": 0.8076,
+    "macro_f1": 0.675,
+    "balanced_accuracy": 0.6463,
+    "per_class": {
+      "functional": {
+        "precision": 0.7937,
+        "recall": 0.9124,
+        "f1-score": 0.8489,
+        "support": 6447.0
+      },
+      "functional needs repair": {
+        "precision": 0.6351,
+        "recall": 0.2642,
+        "f1-score": 0.3732,
+        "support": 863.0
+      },
+      "non functional": {
+        "precision": 0.8479,
+        "recall": 0.7624,
+        "f1-score": 0.8029,
+        "support": 4563.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        5882,
+        85,
+        480
+      ],
+      [
+        491,
+        228,
+        144
+      ],
+      [
+        1038,
+        46,
+        3479
+      ]
+    ],
+    "inspection": [
+      {
+        "share_visited": 0.1,
+        "visits": 1060,
+        "hit_rate": 0.9745,
+        "hit_rate_random": 0.3949,
+        "share_of_problems_found": 0.2469
+      },
+      {
+        "share_visited": 0.2,
+        "visits": 2119,
+        "hit_rate": 0.9278,
+        "hit_rate_random": 0.3949,
+        "share_of_problems_found": 0.4699
+      },
+      {
+        "share_visited": 0.3,
+        "visits": 3178,
+        "hit_rate": 0.8304,
+        "hit_rate_random": 0.3949,
+        "share_of_problems_found": 0.6307
+      }
+    ]
+  },
+  "cross_validation": [
+    {
+      "model": "Always 'functional'",
+      "setting": "known areas",
+      "accuracy": 0.5431,
+      "accuracy_std": 0.0,
+      "macro_f1": 0.2346,
+      "macro_f1_std": 0.0,
+      "balanced_accuracy": 0.3333,
+      "balanced_accuracy_std": 0.0
+    },
+    {
+      "model": "Always 'functional'",
+      "setting": "new areas",
+      "accuracy": 0.5431,
+      "accuracy_std": 0.0002,
+      "macro_f1": 0.2346,
+      "macro_f1_std": 0.0001,
+      "balanced_accuracy": 0.3333,
+      "balanced_accuracy_std": 0.0
+    },
+    {
+      "model": "Logistic regression",
+      "setting": "known areas",
+      "accuracy": 0.7483,
+      "accuracy_std": 0.002,
+      "macro_f1": 0.5764,
+      "macro_f1_std": 0.0033,
+      "balanced_accuracy": 0.561,
+      "balanced_accuracy_std": 0.0019
+    },
+    {
+      "model": "Logistic regression",
+      "setting": "new areas",
+      "accuracy": 0.7364,
+      "accuracy_std": 0.0056,
+      "macro_f1": 0.5626,
+      "macro_f1_std": 0.0119,
+      "balanced_accuracy": 0.5493,
+      "balanced_accuracy_std": 0.0073
+    },
+    {
+      "model": "XGBoost",
+      "setting": "known areas",
+      "accuracy": 0.7994,
+      "accuracy_std": 0.0016,
+      "macro_f1": 0.6762,
+      "macro_f1_std": 0.0046,
+      "balanced_accuracy": 0.6471,
+      "balanced_accuracy_std": 0.0033
+    },
+    {
+      "model": "XGBoost",
+      "setting": "new areas",
+      "accuracy": 0.758,
+      "accuracy_std": 0.0039,
+      "macro_f1": 0.6104,
+      "macro_f1_std": 0.0118,
+      "balanced_accuracy": 0.5889,
+      "balanced_accuracy_std": 0.0089
+    },
+    {
+      "model": "Random forest",
+      "setting": "known areas",
+      "accuracy": 0.801,
+      "accuracy_std": 0.003,
+      "macro_f1": 0.671,
+      "macro_f1_std": 0.0061,
+      "balanced_accuracy": 0.6417,
+      "balanced_accuracy_std": 0.0046
+    },
+    {
+      "model": "Random forest",
+      "setting": "new areas",
+      "accuracy": 0.7527,
+      "accuracy_std": 0.0047,
+      "macro_f1": 0.5953,
+      "macro_f1_std": 0.0079,
+      "balanced_accuracy": 0.5747,
+      "balanced_accuracy_std": 0.0056
+    }
+  ]
+}

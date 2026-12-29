@@ -1,13 +1,2 @@
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-jupyter
-streamlit
-joblib
-streamlit
-pandas
-xgboost
-# pip install -r requirements.txt - to install requirements
-
+# Used by Streamlit Community Cloud. Versions are listed in pyproject.toml.
+-e .

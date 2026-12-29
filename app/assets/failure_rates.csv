@@ -1,0 +1,16 @@
+factor,value,failed_share,pumps
+Water quantity,dry,0.9692,4965
+Water quantity,enough,0.2753,26605
+Water quantity,insufficient,0.3854,12085
+Water quantity,seasonal,0.3183,3217
+Pump age,0-5 years,0.242,9297
+Pump age,11-20 years,0.3572,7536
+Pump age,21-30 years,0.4854,4528
+Pump age,6-10 years,0.3008,4512
+Pump age,Over 30 years,0.6092,5107
+Payment,never pay,0.4759,20265
+Payment,other,0.3169,852
+Payment,pay annually,0.186,2903
+Payment,pay monthly,0.2263,6691
+Payment,pay per bucket,0.2786,7176
+Payment,pay when scheme fails,0.3064,3143

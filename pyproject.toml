@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pumphealth"
+version = "1.0.0"
+description = "Predicts which water pumps in Tanzania are working, need repair or have failed"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.5",
+    "numpy>=2.3",
+    "pandas>=3.0,<4",
+    "plotly>=6.0",
+    "scikit-learn==1.8.0", # the saved model only loads safely with the version that made it
+    "streamlit>=1.50",
+    "xgboost>=3.2,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.12"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "PD", "NPY"]
+ignore = ["PD010"] # pivot and unstack are fine where each cell has one value
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
