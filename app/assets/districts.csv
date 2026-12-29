@@ -1,0 +1,124 @@
+region,lga,functional,functional needs repair,non functional,pumps,latitude,longitude,gps_height,basin
+Arusha,Arusha Rural,696,41,256,993,-3.34,36.69,1491.0,Pangani
+Arusha,Arusha Urban,32,6,9,47,-3.377,36.683,1360.0,Pangani
+Arusha,Karatu,249,0,5,254,-3.356,35.669,1506.0,Internal
+Arusha,Longido,172,21,65,258,-2.78,36.704,1369.0,Internal
+Arusha,Meru,510,25,252,787,-3.34,36.891,1300.0,Pangani
+Arusha,Monduli,79,26,53,158,-3.389,36.056,1060.0,Internal
+Arusha,Ngorongoro,87,21,54,162,-2.503,35.578,1858.5,Internal
+Dar es Salaam,Ilala,276,0,117,393,-6.917,39.156,39.0,Wami / Ruvu
+Dar es Salaam,Kinondoni,36,0,38,74,-6.7,39.129,64.0,Wami / Ruvu
+Dar es Salaam,Temeke,60,2,103,165,-6.902,39.402,-16.0,Wami / Ruvu
+Dodoma,Bahi,121,0,53,174,-6.023,35.501,0.0,Internal
+Dodoma,Chamwino,120,20,138,278,-6.278,35.969,0.0,Wami / Ruvu
+Dodoma,Dodoma Urban,66,30,187,283,-6.122,35.867,0.0,Wami / Ruvu
+Dodoma,Kondoa,160,84,149,393,-4.786,35.847,0.0,Internal
+Dodoma,Kongwa,155,0,125,280,-6.14,36.586,0.0,Wami / Ruvu
+Dodoma,Mpwapwa,156,27,116,299,-6.69,36.394,0.0,Wami / Ruvu
+Iringa,Iringa Rural,417,8,137,562,-7.794,35.487,1410.0,Rufiji
+Iringa,Kilolo,171,2,108,281,-7.912,35.908,1564.0,Rufiji
+Iringa,Ludewa,353,8,86,447,-9.845,34.684,1668.0,Lake Nyasa
+Iringa,Makete,455,0,51,506,-9.327,34.169,2095.0,Lake Nyasa
+Iringa,Mufindi,299,5,123,427,-8.464,35.106,1735.0,Rufiji
+Iringa,Njombe,1620,82,313,2015,-9.15,34.709,1728.0,Rufiji
+Kagera,Biharamulo,219,18,81,318,-2.8,31.341,0.0,Lake Tanganyika
+Kagera,Bukoba Rural,178,81,130,389,-1.441,31.607,0.0,Lake Victoria
+Kagera,Bukoba Urban,38,9,26,73,-1.315,31.805,0.0,Lake Victoria
+Kagera,Chato,105,3,81,189,-2.632,31.716,0.0,Lake Victoria
+Kagera,Karagwe,327,37,255,619,-1.472,30.954,0.0,Lake Victoria
+Kagera,Misenyi,67,23,117,207,-1.201,31.504,0.0,Lake Victoria
+Kagera,Muleba,153,7,169,329,-1.793,31.58,0.0,Lake Victoria
+Kagera,Ngara,301,66,168,535,-2.573,30.621,0.0,Lake Victoria
+Kigoma,Kasulu,489,164,197,850,-4.487,30.117,1287.0,Lake Tanganyika
+Kigoma,Kibondo,375,48,304,727,-3.57,30.703,1322.0,Lake Tanganyika
+Kigoma,Kigoma Rural,231,254,166,651,-4.811,29.745,1016.0,Lake Tanganyika
+Kigoma,Kigoma Urban,12,5,34,51,-4.906,29.677,822.0,Lake Tanganyika
+Kilimanjaro,Hai,409,4,65,478,-3.247,37.199,1233.5,Pangani
+Kilimanjaro,Moshi Rural,584,98,321,1003,-3.304,37.434,1210.0,Pangani
+Kilimanjaro,Moshi Urban,50,0,11,61,-3.351,37.346,804.0,Pangani
+Kilimanjaro,Mwanga,187,39,196,422,-3.689,37.657,1051.0,Pangani
+Kilimanjaro,Rombo,173,14,299,486,-3.185,37.611,1429.5,Pangani
+Kilimanjaro,Same,349,100,241,690,-4.326,37.919,956.0,Pangani
+Kilimanjaro,Siha,329,1,19,349,-3.191,37.073,1319.0,Pangani
+Lindi,Kilwa,102,23,200,325,-8.586,39.185,33.0,Ruvuma / Southern Coast
+Lindi,Lindi Rural,183,21,112,316,-10.044,39.538,83.0,Ruvuma / Southern Coast
+Lindi,Lindi Urban,6,0,10,16,-10.049,39.627,-0.5,Ruvuma / Southern Coast
+Lindi,Liwale,32,3,87,122,-9.8,37.916,463.0,Ruvuma / Southern Coast
+Lindi,Nachingwea,20,13,205,238,-10.27,38.635,345.0,Ruvuma / Southern Coast
+Lindi,Ruangwa,38,13,171,222,-10.169,38.961,297.0,Ruvuma / Southern Coast
+Manyara,Babati,297,44,60,401,-4.206,35.701,1361.0,Internal
+Manyara,Hanang,167,0,64,231,-4.46,35.454,1601.0,Internal
+Manyara,Kiteto,34,23,89,146,-5.487,36.618,1347.0,Wami / Ruvu
+Manyara,Mbulu,154,7,82,243,-4.015,35.362,1776.0,Internal
+Manyara,Simanjiro,146,4,99,249,-3.71,36.987,926.0,Pangani
+Mara,Bunda,108,4,234,346,-2.026,33.797,1220.0,Lake Victoria
+Mara,Musoma Rural,120,16,171,307,-1.743,33.889,1245.0,Lake Victoria
+Mara,Rorya,44,1,120,165,-1.315,34.033,1207.0,Lake Victoria
+Mara,Serengeti,352,18,211,581,-1.8,34.552,1401.0,Lake Victoria
+Mara,Tarime,94,0,68,162,-1.357,34.458,1601.5,Lake Victoria
+Mbeya,Chunya,62,80,99,241,-8.524,33.154,0.0,Lake Rukwa
+Mbeya,Ileje,124,2,61,187,-9.36,33.132,0.0,Lake Nyasa
+Mbeya,Kyela,288,7,384,679,-9.514,33.89,0.0,Lake Nyasa
+Mbeya,Mbarali,250,110,133,493,-8.734,34.219,0.0,Rufiji
+Mbeya,Mbeya Rural,241,22,134,397,-8.949,33.369,0.0,Lake Rukwa
+Mbeya,Mbozi,355,57,411,823,-9.033,32.883,0.0,Lake Rukwa
+Mbeya,Rungwe,562,128,219,909,-9.261,33.692,0.0,Lake Nyasa
+Morogoro,Kilombero,398,67,297,762,-8.107,36.688,270.0,Rufiji
+Morogoro,Kilosa,478,58,341,877,-6.781,37.042,441.0,Wami / Ruvu
+Morogoro,Morogoro Rural,190,44,174,408,-7.05,37.811,271.5,Wami / Ruvu
+Morogoro,Morogoro Urban,51,4,23,78,-6.824,37.649,527.5,Wami / Ruvu
+Morogoro,Mvomero,218,47,284,549,-6.3,37.544,376.0,Wami / Ruvu
+Morogoro,Ulanga,350,29,154,533,-8.798,36.539,324.0,Rufiji
+Mtwara,Masasi,80,57,303,440,-10.804,39.005,329.5,Ruvuma / Southern Coast
+Mtwara,Mtwara Rural,145,5,182,332,-10.455,39.986,49.0,Ruvuma / Southern Coast
+Mtwara,Mtwara Urban,54,7,38,99,-10.287,40.162,-26.0,Ruvuma / Southern Coast
+Mtwara,Nanyumbu,39,0,92,131,-10.965,38.455,327.0,Ruvuma / Southern Coast
+Mtwara,Newala,39,27,120,186,-10.725,39.323,515.0,Ruvuma / Southern Coast
+Mtwara,Tandahimba,59,12,150,221,-10.812,39.568,268.0,Ruvuma / Southern Coast
+Mwanza,Ilemela,56,6,57,119,-2.517,32.983,0.0,Lake Victoria
+Mwanza,Kwimba,354,8,136,498,-2.921,33.365,0.0,Lake Victoria
+Mwanza,Magu,218,60,358,636,-2.562,33.251,0.0,Lake Victoria
+Mwanza,Missungwi,158,1,123,282,-2.85,33.025,0.0,Lake Victoria
+Mwanza,Sengerema,139,0,139,278,-2.526,32.521,0.0,Lake Victoria
+Mwanza,Ukerewe,76,58,150,284,-2.043,33.009,1186.0,Lake Victoria
+Pwani,Bagamoyo,581,1,214,796,-6.511,38.482,133.5,Wami / Ruvu
+Pwani,Kibaha,138,5,72,215,-6.782,38.859,95.0,Wami / Ruvu
+Pwani,Kisarawe,67,0,114,181,-7.1,38.78,191.0,Wami / Ruvu
+Pwani,Mafia,77,13,17,107,-7.909,39.738,-22.0,Rufiji
+Pwani,Mkuranga,205,4,225,434,-7.158,39.221,36.0,Wami / Ruvu
+Pwani,Rufiji,159,3,196,358,-7.839,38.94,12.0,Rufiji
+Rukwa,Mpanda,192,61,264,517,-6.339,31.072,1156.0,Lake Rukwa
+Rukwa,Nkasi,119,16,214,349,-7.586,31.098,1582.0,Lake Rukwa
+Rukwa,Sumbawanga Rural,190,26,213,429,-8.413,31.735,1666.0,Lake Rukwa
+Rukwa,Sumbawanga Urban,55,0,82,137,-7.984,31.622,1860.0,Lake Tanganyika
+Ruvuma,Mbinga,315,43,247,605,-11.016,34.898,1025.0,Lake Nyasa
+Ruvuma,Namtumbo,310,15,237,562,-10.559,36.023,865.5,Ruvuma / Southern Coast
+Ruvuma,Songea Rural,329,29,189,547,-10.627,35.444,993.0,Ruvuma / Southern Coast
+Ruvuma,Songea Urban,41,2,20,63,-10.672,35.645,1081.0,Ruvuma / Southern Coast
+Ruvuma,Tunduru,177,46,120,343,-11.136,37.205,552.0,Ruvuma / Southern Coast
+Shinyanga,Bariadi,462,332,151,945,-2.97,34.148,1346.5,Lake Victoria
+Shinyanga,Bukombe,248,40,113,401,-3.378,32.049,0.0,Lake Tanganyika
+Shinyanga,Kahama,368,4,286,658,-3.861,32.495,0.0,Lake Tanganyika
+Shinyanga,Kishapu,149,34,130,313,-3.623,33.662,0.0,Internal
+Shinyanga,Maswa,405,49,204,658,-3.158,33.779,0.0,Lake Victoria
+Shinyanga,Meatu,251,37,87,375,-3.189,34.256,0.0,Internal
+Shinyanga,Shinyanga Rural,258,10,195,463,-3.796,33.173,0.0,Internal
+Shinyanga,Shinyanga Urban,89,8,64,161,-3.617,33.474,0.0,Internal
+Singida,Iramba,274,36,131,441,-4.355,34.536,1427.0,Internal
+Singida,Manyoni,102,6,201,309,-5.835,34.883,1232.0,Internal
+Singida,Singida Rural,355,54,399,808,-4.786,34.86,1547.5,Internal
+Singida,Singida Urban,86,8,49,143,-4.843,34.742,1500.0,Internal
+Tabora,Igunga,109,13,153,275,-4.292,33.524,0.0,Internal
+Tabora,Nzega,234,8,208,450,-4.203,32.992,0.0,Lake Tanganyika
+Tabora,Sikonge,39,0,99,138,-5.763,32.778,0.0,Lake Tanganyika
+Tabora,Tabora Urban,43,0,79,122,-5.009,32.793,0.0,Lake Tanganyika
+Tabora,Urambo,123,10,176,309,-5.013,32.137,0.0,Lake Tanganyika
+Tabora,Uyui,115,6,147,268,-4.965,32.735,0.0,Lake Tanganyika
+Tanga,Handeni,119,1,90,210,-5.523,38.383,377.0,Pangani
+Tanga,Kilindi,59,1,72,132,-5.458,37.459,0.0,Wami / Ruvu
+Tanga,Korogwe,199,4,128,331,-4.982,38.398,380.0,Pangani
+Tanga,Lushoto,352,42,156,550,-4.658,38.327,1488.0,Pangani
+Tanga,Mkinga,182,0,49,231,-4.825,38.818,0.0,Pangani
+Tanga,Muheza,181,0,92,273,-5.175,38.782,184.0,Pangani
+Tanga,Pangani,52,2,199,253,-5.455,38.938,10.0,Pangani
+Tanga,Tanga,31,3,44,78,-5.042,39.054,47.0,Pangani

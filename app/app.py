@@ -1,106 +1,24 @@
-import sys
-from pathlib import Path
-
-ROOT_DIR = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT_DIR))
+"""PumpHealth dashboard. Start with: streamlit run app/app.py"""
 
 import streamlit as st
-import os
 
-sys.path.append(os.path.abspath(".."))
+st.set_page_config(page_title="PumpHealth", page_icon=":material/water_drop:", layout="wide")
 
-from components.single import render_single_prediction
-from components.batch import render_batch_prediction
+st.html("<style>.block-container {padding-top: 4.5rem; max-width: 1200px}</style>")
 
-# --------------------------------------------------
-# PAGE CONFIG
-# --------------------------------------------------
-
-st.set_page_config(
-    page_title="Water Pump Status Predictor",
-    page_icon="💧",
-    layout="wide"
-)
-
-
-# --------------------------------------------------
-# HEADER
-# --------------------------------------------------
-
-st.title("💧 Water Pump Status Predictor")
-
-st.markdown(
-    """
-    Predict the operational status of a water pump using a trained
-    machine learning model.
-
-    The model predicts whether a pump is:
-
-    - ✅ Functional
-    - ⚠️ Functional but needs repair
-    - ❌ Non-functional
-
-    Choose a prediction mode below.
-    """
-)
-
-st.divider()
-
-
-# --------------------------------------------------
-# ABOUT SECTION
-# --------------------------------------------------
-
-with st.expander("ℹ️ About this application"):
-    st.markdown(
-        """
-        This application uses a machine learning model trained on
-        water pump operational data.
-
-        You can:
-
-        - Predict the status of a single pump
-        - Upload a CSV file for batch predictions
-
-        The app automatically performs the same preprocessing and
-        feature engineering used during model training.
-        """
-    )
-
-
-# --------------------------------------------------
-# MODE SELECTION
-# --------------------------------------------------
-
-mode = st.radio(
-    "Prediction Mode",
+page = st.navigation(
     [
-        "Single Pump Prediction",
-        "Batch Prediction (CSV Upload)"
+        st.Page("screens/overview.py", title="Overview", icon=":material/map:", default=True),
+        st.Page("screens/one_pump.py", title="Check one pump", icon=":material/water_drop:"),
+        st.Page("screens/inspection_list.py", title="Plan inspections", icon=":material/checklist:"),
+        st.Page("screens/model_quality.py", title="How good is it?", icon=":material/analytics:"),
     ],
-    horizontal=True
+    position="top",
 )
+page.run()
 
 st.divider()
-
-
-# --------------------------------------------------
-# ROUTING
-# --------------------------------------------------
-
-if mode == "Single Pump Prediction":
-    render_single_prediction()
-
-elif mode == "Batch Prediction (CSV Upload)":
-    render_batch_prediction()
-
-
-# --------------------------------------------------
-# FOOTER
-# --------------------------------------------------
-
-st.divider()
-
 st.caption(
-    "Water Pump Status Predictor By PumpHealth | Powered by Redi School"
+    "Data: Taarifa and the Tanzanian Ministry of Water, through DrivenData's Pump it Up competition. "
+    "Built by Godwin Ojukwu and Gamaliel Toka at ReDI School."
 )
